@@ -1,0 +1,16 @@
+# Private workout clips and recordings
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.avi
+*.m4v
+*.3gp
+
+# Secrets and temporary files
+.env*
+*.log
+node_modules/
+.vscode/
+.DS_Store
+Thumbs.db
